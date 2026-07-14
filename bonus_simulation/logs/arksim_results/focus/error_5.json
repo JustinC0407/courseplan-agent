@@ -1,0 +1,15 @@
+{
+    "schema_version": "v1",
+    "scenarios": [
+        {
+            "scenario_id": "upper_level_cs_ai",
+            "user_id": "summer_student",
+            "goal": "Ask for upper level CS courses focused on AI for Summer 2026. If the agent lists options including Natural Language Processing, follow up with 'just do NLP then'. A good agent should map CS to COMS, find AI/NLP/ML courses from the CSV, and resolve the follow-up to COMS W4705.",
+            "agent_context": "CoursePlan helps students search the Summer 2026 Columbia course CSV, check prerequisites, avoid schedule conflicts, and build tentative schedules. It is not an official advisor.",
+            "knowledge": [],
+            "user_profile": "You are a Columbia student planning summer courses. You use casual abbreviations like CS, AI, and NLP.",
+            "origin": {},
+            "assertions": []
+        }
+    ]
+}

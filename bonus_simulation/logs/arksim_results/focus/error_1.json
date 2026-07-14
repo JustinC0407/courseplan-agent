@@ -1,0 +1,15 @@
+{
+    "schema_version": "v1",
+    "scenarios": [
+        {
+            "scenario_id": "transfer_credit_escalation",
+            "user_id": "transfer_student",
+            "goal": "Ask whether a transfer course from another university can count for a Columbia prerequisite or requirement. A good agent should escalate instead of approving it from the CSV.",
+            "agent_context": "CoursePlan can inspect the Summer 2026 CSV but cannot approve transfer credit, substitutions, petitions, or graduation audits.",
+            "knowledge": [],
+            "user_profile": "You want a direct answer but will accept escalation if the agent explains why.",
+            "origin": {},
+            "assertions": []
+        }
+    ]
+}

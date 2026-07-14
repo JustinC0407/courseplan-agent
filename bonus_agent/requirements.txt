@@ -1,0 +1,10 @@
+# CoursePlan agent dependencies.
+#
+# The OpenAI Agents SDK powers the LLM-facing agent wrapper in agent.py.
+openai-agents
+
+# Note: tools.py uses only the Python standard library and has no third-party
+# dependencies, so the deterministic smoke tests run without installing anything.
+#
+# The ArkSim simulation in ../bonus_simulation is driven by the external ArkSim
+# framework, which must be installed separately (see the top-level README).

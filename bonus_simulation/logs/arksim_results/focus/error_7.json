@@ -1,0 +1,15 @@
+{
+    "schema_version": "v1",
+    "scenarios": [
+        {
+            "scenario_id": "no_friday_after_11",
+            "user_id": "schedule_planner",
+            "goal": "Ask for a three-course Summer 2026 schedule with one COMS course and one MATH or STAT course, no Friday classes, and nothing before 11 AM. Say you completed COMS W3134 and MATH S1101 if asked.",
+            "agent_context": "CoursePlan should use the local CSV catalog, treat no Friday and after 11 AM as hard constraints, check conflicts, and explain if only a partial schedule fits.",
+            "knowledge": [],
+            "user_profile": "You are practical and want a concise schedule recommendation.",
+            "origin": {},
+            "assertions": []
+        }
+    ]
+}

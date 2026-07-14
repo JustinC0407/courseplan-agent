@@ -1,0 +1,17 @@
+# ArkSim configuration for the CoursePlan agent.
+
+agent_config:
+  agent_type: custom
+  agent_name: courseplan-agent
+  custom_config:
+    module_path: ./my_agent.py
+
+scenario_file_path: ./scenarios.json
+
+num_conversations_per_scenario: 1
+max_turns: 5
+model: gpt-4o-mini
+provider: openai
+
+output_dir: ../logs/arksim_results
+generate_html_report: true
